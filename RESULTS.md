@@ -58,3 +58,17 @@ python measure_q_bias.py --checkpoint outputs/combo_100k/final.pt --output outpu
 
 For another seed, copy the config and change `"seed"`. Numbers can differ slightly on another machine or
 PyTorch version.
+
+## 1-step lookahead search evaluation (100 test games)
+
+Evaluates the trained model by simulating legal moves one step ahead, pruning dead ends, and evaluating candidate states with the learned Q-network (`evaluate_lookahead.py`):
+
+| Model Checkpoint | Who | What | Search policy | Mean score (100 games) | 512 reached | 1024 reached |
+|---|---|---|---|---|---|---|
+| `outputs/combo_100k_seed7/final.pt` | Sandi John + Kay Zin | Strategic reward + Double DQN + softmax (100k, seed 7) | 1-step lookahead | **4,037** | **31.0%** | **2.0%** |
+| `outputs/combo_100k_seed7/final.pt` | Sandi John + Kay Zin | Strategic reward + Double DQN + softmax (100k, seed 7) | greedy reflex (no search) | 4,136 | 29.0% | 2.0% |
+
+Reproduce lookahead evaluation:
+```bash
+python evaluate_lookahead.py --checkpoint outputs/combo_100k_seed7/final.pt --episodes 100 --output outputs/combo_100k_lookahead_100ep
+```
