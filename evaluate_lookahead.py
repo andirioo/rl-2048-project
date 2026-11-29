@@ -11,7 +11,7 @@ from reporting import prepare_output, write_csv, write_json, summarize, plot_eva
 
 
 def evaluate_lookahead_agent(agent, episodes=100, seed=2026, max_steps=20000, progress=True,
-                             render=False, delay=0.0):
+                             render=False, delay=0.0, empty_weight=8.0):
     if episodes < 1:
         raise ValueError("episodes must be >= 1")
     if delay < 0:
@@ -36,17 +36,18 @@ def evaluate_lookahead_agent(agent, episodes=100, seed=2026, max_steps=20000, pr
                         continue
                     next_b, score_gain, _ = move_board(state, a)
                     next_mask = legal_action_mask(next_b)
+                    empty_count = float(np.count_nonzero(next_b == 0))
                     if not next_mask.any():
                         val = -1e9
                     elif hasattr(agent, "critic"):
                         # Member 2's A2C: Critic directly predicts state value V(next_state)
-                        val = score_gain + gamma * agent.critic(agent.encode_batch([next_b]))[0, 0].item()
+                        val = score_gain + gamma * agent.critic(agent.encode_batch([next_b]))[0, 0].item() + empty_weight * empty_count
                     else:
                         # DQN: Q-network predicts Q(next_state, action)
                         q = agent.model(agent.encode_batch([next_b]))[0]
                         legal = torch.as_tensor(next_mask, device=agent.device)
                         best_next = q.masked_fill(~legal, -torch.inf).max().item()
-                        val = score_gain + gamma * best_next
+                        val = score_gain + gamma * best_next + empty_weight * empty_count
 
                     if val > best_val:
                         best_val = val
@@ -89,6 +90,7 @@ def main():
     parser.add_argument("--threads", type=int, default=1)
     parser.add_argument("--render", action="store_true", help="Render each board")
     parser.add_argument("--delay", type=float, default=0.0)
+    parser.add_argument("--empty-weight", type=float, default=8.0, help="Weight bonus for empty cells in lookahead (default: 8.0)")
     args = parser.parse_args()
 
     torch.set_num_threads(args.threads)
@@ -96,7 +98,7 @@ def main():
     model_name = f"{agent.config.algorithm}_{agent.config.network}_lookahead"
 
     output = prepare_output(args.output or f"outputs/eval_{model_name}_{datetime.now():%Y%m%d_%H%M%S_%f}")
-    records = evaluate_lookahead_agent(agent, args.episodes, args.seed, args.max_steps, render=args.render, delay=args.delay)
+    records = evaluate_lookahead_agent(agent, args.episodes, args.seed, args.max_steps, render=args.render, delay=args.delay, empty_weight=args.empty_weight)
     summary = summarize(records, model_name)
 
     write_csv(output / "episodes.csv", records)
