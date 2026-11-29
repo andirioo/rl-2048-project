@@ -67,8 +67,14 @@ Evaluates the trained model by simulating legal moves one step ahead, pruning de
 |---|---|---|---|---|---|---|
 | `outputs/combo_100k_seed7/final.pt` | Sandi John + Kay Zin | Strategic reward + Double DQN + softmax (100k, seed 7) | 1-step lookahead | **4,037** | **31.0%** | **2.0%** |
 | `outputs/combo_100k_seed7/final.pt` | Sandi John + Kay Zin | Strategic reward + Double DQN + softmax (100k, seed 7) | greedy reflex (no search) | 4,136 | 29.0% | 2.0% |
+| `outputs/student_strategic_100k/final.pt` | Sandi John + Uihyeon Kim | A2C + strategic reward + CNN (100k) | 1-step lookahead | **3,571** | **16.0%** | **1.0%** |
+| `outputs/student_strategic_100k/final.pt` | Sandi John + Uihyeon Kim | A2C + strategic reward + CNN (100k) | greedy reflex (no search) | 2,635 | 7.7% | 0.0% |
 
 Reproduce lookahead evaluation:
 ```bash
+# Member 1 + 3 combo with lookahead
 python evaluate_lookahead.py --checkpoint outputs/combo_100k_seed7/final.pt --episodes 100 --output outputs/combo_100k_lookahead_100ep
+
+# Member 2 + 3 combo with lookahead
+python evaluate_lookahead.py --checkpoint outputs/student_strategic_100k/final.pt --episodes 100 --output outputs/student_strategic_100k_lookahead
 ```
