@@ -38,7 +38,11 @@ def evaluate_lookahead_agent(agent, episodes=100, seed=2026, max_steps=20000, pr
                     next_mask = legal_action_mask(next_b)
                     if not next_mask.any():
                         val = -1e9
+                    elif hasattr(agent, "critic"):
+                        # Member 2's A2C: Critic directly predicts state value V(next_state)
+                        val = score_gain + gamma * agent.critic(agent.encode_batch([next_b]))[0, 0].item()
                     else:
+                        # DQN: Q-network predicts Q(next_state, action)
                         q = agent.model(agent.encode_batch([next_b]))[0]
                         legal = torch.as_tensor(next_mask, device=agent.device)
                         best_next = q.masked_fill(~legal, -torch.inf).max().item()
