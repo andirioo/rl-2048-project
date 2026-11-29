@@ -51,6 +51,33 @@ class Member3Tests(unittest.TestCase):
         # 5 more empty cells at 2.0 each = 10.0 difference
         self.assertAlmostEqual(reward_a - reward_b, 10.0)
 
+    def test_strategic_v2_monotonicity_and_dislodge(self):
+        config = Config(reward="strategic_v2")
+        info = {"score_delta": 0, "score": 256, "merges": 0}
+        
+        # 1. Monotonic row should beat non-monotonic row
+        state = np.zeros((4, 4), dtype=np.int64)
+        board_mono = np.zeros((4, 4), dtype=np.int64)
+        board_mono[0] = [256, 128, 64, 32]
+        
+        board_disordered = np.zeros((4, 4), dtype=np.int64)
+        board_disordered[0] = [256, 32, 128, 64]
+        
+        reward_mono = compute_reward(state, board_mono, info, config)
+        reward_disordered = compute_reward(state, board_disordered, info, config)
+        self.assertGreater(reward_mono, reward_disordered)
+        
+        # 2. Dislodging penalty test
+        state_corner = np.zeros((4, 4), dtype=np.int64)
+        state_corner[0, 0] = 256
+        next_dislodged = np.zeros((4, 4), dtype=np.int64)
+        next_dislodged[1, 1] = 256
+        
+        reward_dislodged = compute_reward(state_corner, next_dislodged, info, config)
+        # Should include -25.0 dislodge penalty
+        self.assertLess(reward_dislodged, 0)
+
 
 if __name__ == "__main__":
     unittest.main()
+
