@@ -1,0 +1,10 @@
+{
+  "algorithm": "dqn",
+  "double_dqn": true,
+  "epsilon_schedule": "cosine",
+  "network": "mlp",
+  "encoding": "log2",
+  "reward": "strategic",
+  "seed": 42,
+  "output_dir": "outputs/strategic_ddqn_mlp_log2_20k"
+}

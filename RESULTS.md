@@ -102,9 +102,10 @@ Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Str
 - **Strategic V1 Reward (Score + Empty Bonus + Corner-Max):**
   - **20k steps solo:** **2,825.2** mean score (+65.7% over the 1,705 baseline, 12% $\ge$512).
 - **Representation & Network Ablations (20k steps):**
-  - **CNN + One-Hot + Strategic:** **2,825** (Solo DQN, 12% $\ge$512)
-  - **MLP + One-Hot + Strategic (`configs/strategic_ddqn_mlp.json`):** **2,198** (3-seed mean; peak single run: **2,890.4**, 17% $\ge$512)
+  - **CNN + One-Hot + Strategic:** **2,825** (Solo DQN, 12% $\ge$512) / **3,007.5** (Double DQN, 20% $\ge$512)
   - **CNN + Log2 + Strategic (`outputs/eval_strategic_ddqn_log2_20k`):** **2,984.8** (12% $\ge$512)
+  - **MLP + One-Hot + Strategic (`configs/strategic_ddqn_mlp.json`):** **2,198** (3-seed mean; peak single run: **2,890.4**, 17% $\ge$512)
+  - **MLP + Log2 + Strategic (`configs/strategic_ddqn_mlp_log2.json`):** **2,093.8** (2.0% $\ge$512)
   - **MLP + Log2 + Raw Score (`configs/dqn_mlp.json`):** **2,281** (3-seed mean, 2.7% $\ge$512)
 - **Strategic V2 Negative Ablation (100k steps):**
   - Score: **2,736** (Score std: 1,345, 7.0% $\ge$512).
