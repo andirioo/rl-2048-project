@@ -1,0 +1,9 @@
+{
+  "algorithm": "dqn",
+  "double_dqn": true,
+  "epsilon_schedule": "softmax",
+  "network": "cnn",
+  "encoding": "one_hot",
+  "reward": "strategic_v2",
+  "output_dir": "outputs/strategic_v2_ddqn_softmax_100k"
+}
