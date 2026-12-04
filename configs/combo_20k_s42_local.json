@@ -1,0 +1,10 @@
+{
+  "algorithm": "dqn",
+  "double_dqn": true,
+  "epsilon_schedule": "softmax",
+  "network": "cnn",
+  "encoding": "one_hot",
+  "reward": "strategic",
+  "seed": 42,
+  "output_dir": "outputs/combo_20k_s42_local"
+}

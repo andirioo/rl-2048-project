@@ -146,9 +146,10 @@ A post-training decision-time search method that simulates legal moves one step 
 | Model Checkpoint | Policy | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Relative improvement |
 |---|---|---|---|---|---|---|
 | `student_strategic_100k/final.pt` | Standard reflex (`evaluate.py`) | 2,636.0 | 1,255.3 | 6.0% | 0.0% | Baseline |
-| `student_strategic_100k/final.pt` | **1-step lookahead (`evaluate_lookahead.py`)** | **2,974.3** | 1,428.7 | **14.0%** | **0.0%** | **+12.8% Score Boost** |
+| `student_strategic_100k/final.pt` | 1-step lookahead (`--empty-weight 8.0`) | 2,974.3 | 1,428.7 | 14.0% | 0.0% | +12.8% Score Boost |
+| `student_strategic_100k/final.pt` | **1-step lookahead (`--empty-weight 20.0`)** | **3,066.6** | 1,613.1 | **16.0%** | **1.0%** | **+16.3% Score Boost** |
 
-> **Key Finding:** Even though A2C fundamentally struggles on 2048 compared to DQN, 1-step lookahead still produced a **+12.8% performance boost** (+338.3 points) and more than **doubled the 512 tile rate** (from 6.0% to 14.0%) on the exact same checkpoint!
+> **Key Finding:** Even though A2C fundamentally struggles on 2048 compared to DQN, 1-step lookahead with `--empty-weight 20.0` produced a **+16.3% performance boost** (+430.6 points), increased the 512 tile rate by **2.7×** (from 6.0% to 16.0%), and achieved A2C's **first 1024 tile (1.0%, peak game score 10,836)** on the exact same checkpoint!
 
 ---
 
