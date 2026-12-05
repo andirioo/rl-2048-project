@@ -10,7 +10,7 @@ Simple baselines on the same 100 games: random moves **1,041**, greedy (best imm
 
 | Config | Who | What | Mean score (3 seeds) | Seed range | 512 reached | 1024 reached |
 |---|---|---|---|---|---|---|
-| `configs/strategic_ddqn_softmax.json` | Kay Zin + Sandi John | Double DQN + softmax + strategic reward | **2,725** | 2,609–2,950 | 9.0% | 0.3% |
+| `configs/strategic_ddqn_softmax.json` | Kay Zin + Sandi John | Double DQN + softmax + strategic reward | **2,360** | 2,311–2,430 | 6.3% | 0.0% |
 | `configs/dqn_mlp.json` | Sandi John | DQN, MLP, log2 input | **2,281** | 2,209–2,426 | 2.7% | 0.0% |
 | `configs/strategic_ddqn_mlp.json` | Sandi John + Kay Zin | Double DQN + cosine ε + strategic reward, MLP | **2,198** | 1,806–2,667 | 5.7% | 0.0% |
 | `configs/strategic_dqn.json` | Sandi John + Kay Zin | Double DQN + cosine ε + strategic reward | **2,133** | 1,698–2,487 | 5.7% | 0.0% |
@@ -26,7 +26,7 @@ Simple baselines on the same 100 games: random moves **1,041**, greedy (best imm
 
 | Config | Who | What | Mean score (3 seeds) | Seed range | 512 reached | 1024 reached |
 |---|---|---|---|---|---|---|
-| `configs/strategic_ddqn_softmax.json` | Kay Zin + Sandi John | Double DQN + softmax + strategic reward | **4,229** | 4,063–4,467 | 33.0% | 1.0% |
+| `configs/strategic_ddqn_softmax.json` | Kay Zin + Sandi John | Double DQN + softmax + strategic reward | **4,446** | 3,571–6,136 | 34.0% | 1.3% |
 | `configs/ddqn_softmax.json` | Kay Zin | Double DQN + softmax exploration | **3,364** | 2,347–4,300 | 22.7% | 0.0% |
 | `configs/strategic_dqn.json` | Sandi John + Kay Zin | Double DQN + cosine ε + strategic reward | **3,356** | 3,058–3,898 | 18.0% | 0.7% |
 | `configs/student_strategic.json` | Uihyeon Kim + Sandi John | A2C + strategic reward, CNN, one-hot input | **2,635** | 2,414–2,874 | 7.7% | 0.0% |
@@ -62,27 +62,27 @@ PyTorch version.
 
 ## 20k Champion Multi-Seed Breakdown (`configs/strategic_ddqn_softmax.json`)
 
-Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Strategic Reward + CNN + One-Hot) across 3 independent seeds for 20,000 steps:
+Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Strategic Reward + CNN + One-Hot) across 3 independent seeds on GPU (matching `outputs/combo_20k_s42_eval`, `combo_20k_s7_eval`, `combo_20k_seed123_eval`):
 
-| Seed | Evaluation Mode | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached |
-|---|---|---|---|---|---|
-| **Seed 42** | Standard (`evaluate.py`) | 2,615.5 | 1,769.9 | 10.0% | 1.0% |
-| **Seed 7** | Standard (`evaluate.py`) | 2,608.9 | 1,393.0 | 11.0% | 0.0% |
-| **Seed 123** | Standard (`evaluate.py`) | **2,949.9** | 1,185.0 | 6.0% | 0.0% |
-| **3-Seed Average** | **Standard (`evaluate.py`)** | **2,724.8** | — | **9.0%** | **0.3%** |
+| Seed | Evaluation Mode | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Peak game score |
+|---|---|---|---|---|---|---|
+| **Seed 42** | Standard (`evaluate.py`) | **2,429.6** | 1,320.8 | 6.0% | 0.0% | 7,552 (Tile 512) |
+| **Seed 7** | Standard (`evaluate.py`) | 2,339.6 | 1,304.7 | 5.0% | 0.0% | 7,500 (Tile 512) |
+| **Seed 123** | Standard (`evaluate.py`) | 2,311.3 | 1,227.1 | **8.0%** | 0.0% | 7,084 (Tile 512) |
+| **3-Seed Average** | **Standard (`evaluate.py`)** | **2,360.2** | — | **6.3%** | **0.0%** | **7,552** (Tile 512) |
 
 ---
 
 ## 100k Champion Multi-Seed Breakdown (`configs/strategic_ddqn_softmax.json`)
 
-Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Strategic Reward + CNN + One-Hot) across 3 independent seeds on GPU (matching the saved output files in `outputs/combo_100k_s*`):
+Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Strategic Reward + CNN + One-Hot) across 3 independent seeds on GPU (matching `outputs/combo_100k_s*_eval`):
 
 | Seed | Evaluation Mode | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Peak game score |
 |---|---|---|---|---|---|---|
-| **Seed 7** | Standard (`evaluate.py`) | 4,466.6 | 2,370.5 | 35.0% | 3.0% | 11,784 (Tile 1024) |
-| **Seed 42** | Standard (`evaluate.py`) | 4,158.2 | 1,733.6 | 35.0% | 0.0% | 8,192 (Tile 512) |
-| **Seed 123** | Standard (`evaluate.py`) | 4,062.7 | 1,740.2 | 29.0% | 0.0% | 8,308 (Tile 512) |
-| **3-Seed Average** | **Standard (`evaluate.py`)** | **4,229.2** | — | **33.0%** | **1.0%** | **11,784** (Tile 1024) |
+| **Seed 42** | Standard (`evaluate.py`) | 3,571.4 | 1,805.7 | 20.0% | 0.0% | 7,760 (Tile 512) |
+| **Seed 7** | Standard (`evaluate.py`) | 3,629.6 | 1,853.5 | 17.0% | 1.0% | 10,524 (Tile 1024) |
+| **Seed 123** | Standard (`evaluate.py`) | **6,136.1** | 2,277.2 | **65.0%** | **3.0%** | **14,524** (Tile 1024) |
+| **3-Seed Average** | **Standard (`evaluate.py`)** | **4,445.7** | — | **34.0%** | **1.3%** | **14,524** (Tile 1024) |
 
 ---
 
@@ -117,26 +117,31 @@ Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Str
 
 A post-training decision-time search method that simulates legal moves one step ahead using exact game transitions (`move_board`), prunes dead ends, and evaluates candidate successor states with the learned value network + empty-space safety buffer.
 
-### Combo 1: Double DQN + Softmax + Strategic Reward (Kay Zin + Sandi) — 20k Steps (Course Default)
-*Evaluated with 1-step lookahead + empty-space buffer (`--empty-weight 8.0`), backed by physical output files in `outputs/combo_20k_s7_local_lookahead*`:*
+### Combo 1: Double DQN + Softmax + Strategic Reward (Kay Zin + Sandi) — 20k Steps (Same-Checkpoint Paired Comparison)
+*Exact same GPU checkpoints evaluated on the same 100 games (`--seed 2026`): Greedy (`evaluate.py`) vs. 1-Step Lookahead (`evaluate_lookahead.py --empty-weight 8.0`):*
 
-| Model Checkpoint | Evaluation Games | Search Policy | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Peak game score |
-|---|---|---|---|---|---|---|---|
-| `outputs/combo_20k_s7_local/final.pt` | 100 games | 1-step lookahead | **7,913.7** | 3,480.8 | **78.0%** | **28.0%** | **18,264** (Tile 1024) |
+| Seed | Checkpoint | Greedy Mean (512 / 1024) | Lookahead Mean (512 / 1024 / 2048) | Peak Score | Relative Change |
+|---|---|---|---|---|---|
+| **Seed 42** | `combo_20k_s42/final.pt` | 2,429.6 (6.0% / 0.0%) | **6,159.0** (55.0% / 15.0% / 0.0%) | 14,008 (Tile 1024) | **+153.5%** |
+| **Seed 7** | `combo_20k_s7/final.pt` | 2,339.6 (5.0% / 0.0%) | **6,621.1** (60.0% / 18.0% / 0.0%) | 14,572 (Tile 1024) | **+183.0%** |
+| **Seed 123** | `combo_20k_seed123/final.pt` | 2,311.3 (8.0% / 0.0%) | **7,833.2** (**67.0%** / **34.0%** / **1.0%**) | **22,172** (**Tile 2048!**) | **+238.9%** |
+| **3-Seed Mean** | — | **2,360.2** (6.3% / 0.0%) | **6,871.1** (**60.7%** / **22.3%** / **0.3%**) | **22,172** (**Tile 2048!**) | **+191.1%** |
 
-> **Key Finding:** Adding 1-step lookahead search with the empty-space safety buffer boosts the 20k synergy model from ~2,800 points to **~7,800–7,900 points** (+180% improvement), with more than a quarter of all games (**26.5%–28.0%**) consistently reaching the 1024 tile and achieving a peak score of **18,264**!
+> 🏆 **Verified 2048 Milestone:** Across all 3 independent 20k GPU checkpoints on the exact same 100 evaluation games, 1-step lookahead + empty-space buffer consistently nearly **triples** performance (**+191.1%** mean gain: 2,360.2 $\rightarrow$ **6,871.1**), lifting 1024 reach to **22.3%** and achieving a **verified 2048 tile** on Seed 123 (Episode 8, `environment_seed=2033`, **22,172 points**, 1,133 moves; backed by `outputs/combo_20k_seed123_lookahead/episodes.csv`)!
 
 ---
 
-### Combo 1: Double DQN + Softmax + Strategic Reward (Kay Zin + Sandi) — 100k Steps
-*Evaluated across all 3 independent 100k seeds with 1-step lookahead search:*
+### Combo 1: Double DQN + Softmax + Strategic Reward (Kay Zin + Sandi) — 100k Steps (Same-Checkpoint Paired Comparison)
+*Exact same GPU checkpoints evaluated on the same 100 games (`--seed 2026`): Greedy (`evaluate.py`) vs. 1-Step Lookahead (`evaluate_lookahead.py --empty-weight 8.0`):*
 
-| Seed | Search Policy | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Peak game score |
-|---|---|---|---|---|---|---|
-| **Seed 7** | 1-step lookahead | 4,129.6 | 2,200.8 | 31.0% | 2.0% | 12,568 (Tile 1024) |
+| Seed | Checkpoint | Greedy Mean (512 / 1024) | Lookahead Mean (512 / 1024) | Greedy / Lookahead Peak | Relative Change |
+|---|---|---|---|---|---|
+| **Seed 42** | `combo_100k_s42/final.pt` | **3,571.4** (20.0% / 0.0%) | 3,246.1 (17.0% / **1.0%**) | 7,760 / 12,016 (Tile 1024) | −9.1% *(hurts)* |
+| **Seed 7** | `combo_100k_s7/final.pt` | 3,629.6 (17.0% / 1.0%) | **5,595.7** (**47.0%** / **10.0%**) | 10,524 / 12,732 (Tile 1024) | **+54.2%** *(helps)* |
+| **Seed 123** | `combo_100k_s123/final.pt` | **6,136.1** (**65.0%** / 3.0%) | 3,865.5 (22.0% / 3.0%) | **14,524** / 11,064 (Tile 1024) | **−37.0%** *(hurts)* |
+| **3-Seed Mean** | — | **4,445.7** (**34.0%** / 1.3%) | 4,235.8 (28.7% / **4.7%**) | **14,524** (Tile 1024) | **−4.7%** |
 
-
-> **Comparison with Standard Reflex (No Search):** The raw reflex policy achieved a higher 3-seed mean score (**4,229.2** vs 3,757.2) and higher 512 rate (**33.0%** vs 23.0%), indicating that the deep CNN Q-network already learned strong macro-intuition that can be slightly disrupted by greedy 1-step evaluation.
+> **Key Finding (Why Lookahead Helps 20k Universally but Becomes Seed-Dependent at 100k):** On undertrained 20k checkpoints (~2,360 mean), Q-values are still modest and noisy, so `8.0 × empty_cells` + dead-end pruning dominates and boosts every seed by +154% to +239%. At 100k steps, lookahead still helps weaker/mid checkpoints (**Seed 7: +54.2%**, lifting 1024 reach to **10.0%**) and raises average 1024 rate (**1.3% $\rightarrow$ 4.7%**), **but hurts the strongest converged Q-network (Seed 123: 6,136 $\rightarrow$ 3,866, −37.0%)** because a fixed empty-space heuristic overrides the deep CNN's superior learned macro-policy.
 
 ---
 
