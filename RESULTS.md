@@ -86,6 +86,20 @@ Trained with Member 1 + Member 3 synergy (Double DQN + Softmax Exploration + Str
 
 ---
 
+## Scaling Beyond 100k: 300k Wider CNN (`evaluate.py`, No Search)
+
+Testing whether removing classroom capacity bottlenecks (`channels=64`, `conv_depth=64`, `hidden_units=256`, `replay_capacity=50000`, `batch_size=128`, `epsilon_decay_steps=100000`, `total_steps=300000`, seed 123) scales pure reflex play under unmodified `evaluate.py` (`--episodes 100 --seed 2026`, matching `outputs/combo_300k_wide_s123_eval`):
+
+| Training Scale (Seed 123) | Evaluation Mode | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | Peak game score |
+|---|---|---|---|---|---|---|
+| 20k (`ch=32, replay=20k`) | Standard (`evaluate.py`) | 2,311.3 | 1,227.1 | 8.0% | 0.0% | 7,084 (Tile 512) |
+| 100k (`ch=32, replay=20k`) | Standard (`evaluate.py`) | 6,136.1 | 2,277.2 | 65.0% | 3.0% | 14,524 (Tile 1024) |
+| **300k Wide (`ch=64, hidden=256, replay=50k`)** | **Standard (`evaluate.py`)** | **7,392.0** | 3,412.5 | **69.0%** | **28.0%** | **15,084** (Tile 1024) |
+
+> **Key Finding:** Scaling network width, replay capacity, and training steps to 300k raises pure reflex `evaluate.py` to **7,392.0 mean score** and increases 1024 reach **9.3×** (from 3.0% to **28.0%**) with **zero search**.
+
+---
+
 ## Individual Member Results & Key Ablations
 
 ### Member 1: Kay Zin (Algorithm & Exploration)
@@ -128,6 +142,18 @@ A post-training decision-time search method that simulates legal moves one step 
 | **3-Seed Mean** | — | **2,360.2** (6.3% / 0.0%) | **6,871.1** (**60.7%** / **22.3%** / **0.3%**) | **22,172** (**Tile 2048!**) | **+191.1%** |
 
 > 🏆 **Verified 2048 Milestone:** Across all 3 independent 20k GPU checkpoints on the exact same 100 evaluation games, 1-step lookahead + empty-space buffer consistently nearly **triples** performance (**+191.1%** mean gain: 2,360.2 $\rightarrow$ **6,871.1**), lifting 1024 reach to **22.3%** and achieving a **verified 2048 tile** on Seed 123 (Episode 8, `environment_seed=2033`, **22,172 points**, 1,133 moves; backed by `outputs/combo_20k_seed123_lookahead/episodes.csv`)!
+
+### Empty-Weight Sensitivity Sweep (200 Unseen Games, `--seed 3000`)
+*Reusing the exact same `outputs/combo_20k_seed123/final.pt` checkpoint across 200 fresh evaluation games (`outputs/sweep_20k_s123_w*`) to isolate the effect of 1-step Q-lookahead (`w = 0`) vs. the empty-space safety buffer (`w = 4, 8, 12`):*
+
+| `--empty-weight` | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | $\ge$2048 reached | Peak game score |
+|---|---|---|---|---|---|---|
+| **`w = 0`** *(Pure Q-lookahead, no heuristic)* | 7,934.9 | 3,696.5 | 69.5% | 29.5% | 0.0% | 18,496 (Tile 1024) |
+| **`w = 4`** | 8,082.7 | 3,660.7 | **73.0%** | 30.0% | 0.0% | 19,592 (Tile 1024) |
+| **`w = 8`** *(Sweet spot)* | **8,216.4** | 3,863.4 | 70.5% | **32.0%** | **0.5%** | **22,544** (**Tile 2048!**) |
+| **`w = 12`** | 7,942.9 | 3,801.0 | 69.0% | 29.5% | 0.0% | 19,656 (Tile 1024) |
+
+> **Key Finding:** Even with **`--empty-weight 0` (zero hand-crafted empty-cell bonus)**, pure 1-step Q-lookahead + dead-end pruning achieves **7,934.9 mean score** and **29.5% $\ge$1024** — proving ~95% of the lookahead gain comes from the learned Q-network itself. **`w = 8.0`** forms a clean inverted-U sweet spot (**8,216.4 mean**, **32.0% $\ge$1024**, and a second verified **2048 tile** at **22,544 points** on fresh unseen games).
 
 ---
 
