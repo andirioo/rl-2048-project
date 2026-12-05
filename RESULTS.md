@@ -101,13 +101,15 @@ Testing whether removing classroom capacity bottlenecks (`channels=64`, `conv_de
 ### Wider CNN Checkpoint Learning Curve (300 Fresh Games, `--seed 4000`, `evaluate.py` Only)
 *Evaluating saved checkpoints (`step_200000.pt`, `step_250000.pt`, `final.pt`) from `outputs/combo_300k_wide_s123/` on the exact same 300 unseen games (`outputs/combo_300k_wide_s123_eval300_*`, zero search):*
 
-| Checkpoint | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | $\ge$2048 reached | Peak game score |
-|---|---|---|---|---|---|---|
-| **`step_200000.pt` (200k)** 🏆 | **7,684.2** | 3,780.5 | **77.7%** | **19.7%** | **0.7% (2/300)** | **23,080** (**Tile 2048!**) |
-| `step_250000.pt` (250k) | 6,703.8 | 3,506.1 | 71.0% | 16.3% | 0.0% (0/300) | 19,084 (Tile 1024) |
-| `final.pt` (300k) | 6,734.6 | 3,240.1 | 69.7% | 18.0% | 0.0% (0/300) | 19,000 (Tile 1024) |
+| Checkpoint | Evaluation Batch | Mean score | Score std | $\ge$512 reached | $\ge$1024 reached | $\ge$2048 reached | Peak game score |
+|---|---|---|---|---|---|---|---|
+| **`step_200000.pt` (200k)** 🏆 | 300 games (`--seed 4000`) | **7,684.2** | 3,780.5 | **77.7%** | 19.7% | **0.7% (2/300)** | **23,080** (**Tile 2048!**) |
+| **`step_200000.pt` (200k)** | 500 games (`--seed 5000`) | **7,420.3** | 3,621.9 | 76.0% | **21.6%** | 0.0% (0/500) | 18,396 (Tile 1024) |
+| **`step_200000.pt` (Pooled)** | **800 unseen games** | **7,519.3** | — | **76.6%** | **20.9% (167/800)** | **0.25% (2/800)** | **23,080** (**Tile 2048!**) |
+| `step_250000.pt` (250k) | 300 games (`--seed 4000`) | 6,703.8 | 3,506.1 | 71.0% | 16.3% | 0.0% (0/300) | 19,084 (Tile 1024) |
+| `final.pt` (300k) | 300 games (`--seed 4000`) | 6,734.6 | 3,240.1 | 69.7% | 18.0% | 0.0% (0/300) | 19,000 (Tile 1024) |
 
-> 🏆 **Pure `evaluate.py` 2048 Milestone (Zero Search):** At **200k steps**, unmodified greedy `evaluate.py` officially reached the **2048 tile twice** on unseen games — Episode 12 (`environment_seed=4011`, **22,556 points**, 1,166 moves) and Episode 275 (`environment_seed=4274`, **23,080 points**, 1,175 moves; backed by `outputs/combo_300k_wide_s123_eval300_200k/episodes.csv`). Performance peaked at 200k and plateaued/drifted slightly at 250k–300k under a fixed learning rate (`3e-4`), showing that checkpoint selection outperforms training blindly past convergence.
+> 🏆 **Pure `evaluate.py` 2048 Milestone (Zero Search):** At **200k steps**, unmodified greedy `evaluate.py` officially reached the **2048 tile twice** across 800 unseen games (**0.25%** pooled rate, **20.9% $\ge$1024**, **7,519.3 mean**) — Episode 12 (`environment_seed=4011`, **22,556 points**, 1,166 moves) and Episode 275 (`environment_seed=4274`, **23,080 points**, 1,175 moves; backed by `outputs/combo_300k_wide_s123_eval300_200k/episodes.csv` and `outputs/combo_300k_wide_s123_eval500_200k/episodes.csv`). Performance peaked at 200k and plateaued/drifted slightly at 250k–300k under a fixed learning rate (`3e-4`), showing that checkpoint selection outperforms training blindly past convergence.
 
 ---
 
