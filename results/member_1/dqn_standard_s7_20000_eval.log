@@ -1,0 +1,17 @@
+Evaluation 10/100 | score 2928 | max tile 256
+Evaluation 20/100 | score 1460 | max tile 128
+Evaluation 30/100 | score 1312 | max tile 128
+Evaluation 40/100 | score 1968 | max tile 128
+Evaluation 50/100 | score 1312 | max tile 128
+Evaluation 60/100 | score 1328 | max tile 128
+Evaluation 70/100 | score 1116 | max tile 128
+Evaluation 80/100 | score 1828 | max tile 128
+Evaluation 90/100 | score 1376 | max tile 128
+Evaluation 100/100 | score 2248 | max tile 256
+
+Model: dqn_cnn; completed 100/100
+Mean score: 1574.88; sample std: 721.4042602221494
+>=512: 1.0%
+>=1024: 0.0%
+>=2048: 0.0%
+Results: results_kayzin/dqn_standard_s7_20000_eval

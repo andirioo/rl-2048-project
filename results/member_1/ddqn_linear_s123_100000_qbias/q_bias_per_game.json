@@ -1,0 +1,802 @@
+[
+  {
+    "episode": 1,
+    "score": 1076,
+    "steps": 119,
+    "mean_predicted_q": 301.5635660636325,
+    "mean_actual_return": 431.8870860323925,
+    "mean_overestimation": -130.32351996875997
+  },
+  {
+    "episode": 2,
+    "score": 2848,
+    "steps": 236,
+    "mean_predicted_q": 282.64312841124456,
+    "mean_actual_return": 781.6685750772967,
+    "mean_overestimation": -499.0254466660521
+  },
+  {
+    "episode": 3,
+    "score": 1264,
+    "steps": 126,
+    "mean_predicted_q": 292.34227607363744,
+    "mean_actual_return": 474.34764309405983,
+    "mean_overestimation": -182.00536702042237
+  },
+  {
+    "episode": 4,
+    "score": 624,
+    "steps": 86,
+    "mean_predicted_q": 296.7997823315998,
+    "mean_actual_return": 247.1293095963638,
+    "mean_overestimation": 49.67047273523592
+  },
+  {
+    "episode": 5,
+    "score": 652,
+    "steps": 86,
+    "mean_predicted_q": 284.56003091501634,
+    "mean_actual_return": 261.47332850663,
+    "mean_overestimation": 23.086702408386284
+  },
+  {
+    "episode": 6,
+    "score": 2356,
+    "steps": 198,
+    "mean_predicted_q": 296.3732886266227,
+    "mean_actual_return": 739.5785814663667,
+    "mean_overestimation": -443.20529283974406
+  },
+  {
+    "episode": 7,
+    "score": 1284,
+    "steps": 132,
+    "mean_predicted_q": 290.1309570543694,
+    "mean_actual_return": 475.58098965627494,
+    "mean_overestimation": -185.45003260190555
+  },
+  {
+    "episode": 8,
+    "score": 2452,
+    "steps": 206,
+    "mean_predicted_q": 292.42352798610057,
+    "mean_actual_return": 742.9000331763931,
+    "mean_overestimation": -450.4765051902926
+  },
+  {
+    "episode": 9,
+    "score": 2800,
+    "steps": 230,
+    "mean_predicted_q": 287.8551055244778,
+    "mean_actual_return": 809.988956591638,
+    "mean_overestimation": -522.1338510671603
+  },
+  {
+    "episode": 10,
+    "score": 2840,
+    "steps": 230,
+    "mean_predicted_q": 293.0260464212169,
+    "mean_actual_return": 829.1240189597627,
+    "mean_overestimation": -536.0979725385457
+  },
+  {
+    "episode": 11,
+    "score": 708,
+    "steps": 94,
+    "mean_predicted_q": 292.0794445605988,
+    "mean_actual_return": 277.0709450780358,
+    "mean_overestimation": 15.008499482563007
+  },
+  {
+    "episode": 12,
+    "score": 2976,
+    "steps": 245,
+    "mean_predicted_q": 297.3606856988401,
+    "mean_actual_return": 847.4981303968551,
+    "mean_overestimation": -550.1374446980149
+  },
+  {
+    "episode": 13,
+    "score": 1408,
+    "steps": 147,
+    "mean_predicted_q": 289.56283340973107,
+    "mean_actual_return": 486.610993541218,
+    "mean_overestimation": -197.0481601314869
+  },
+  {
+    "episode": 14,
+    "score": 1440,
+    "steps": 149,
+    "mean_predicted_q": 303.3361379124174,
+    "mean_actual_return": 515.285392658916,
+    "mean_overestimation": -211.94925474649855
+  },
+  {
+    "episode": 15,
+    "score": 1092,
+    "steps": 117,
+    "mean_predicted_q": 288.66863426795373,
+    "mean_actual_return": 414.578188077304,
+    "mean_overestimation": -125.90955380935031
+  },
+  {
+    "episode": 16,
+    "score": 1544,
+    "steps": 160,
+    "mean_predicted_q": 300.1326523780823,
+    "mean_actual_return": 527.0926542750183,
+    "mean_overestimation": -226.960001896936
+  },
+  {
+    "episode": 17,
+    "score": 2004,
+    "steps": 169,
+    "mean_predicted_q": 294.04121714936207,
+    "mean_actual_return": 716.1929647342578,
+    "mean_overestimation": -422.15174758489565
+  },
+  {
+    "episode": 18,
+    "score": 2036,
+    "steps": 167,
+    "mean_predicted_q": 300.295263872889,
+    "mean_actual_return": 720.0578996153623,
+    "mean_overestimation": -419.7626357424734
+  },
+  {
+    "episode": 19,
+    "score": 4808,
+    "steps": 335,
+    "mean_predicted_q": 295.4033757451755,
+    "mean_actual_return": 1103.1998631657134,
+    "mean_overestimation": -807.7964874205379
+  },
+  {
+    "episode": 20,
+    "score": 1636,
+    "steps": 165,
+    "mean_predicted_q": 290.82598229610556,
+    "mean_actual_return": 542.5160855102903,
+    "mean_overestimation": -251.69010321418477
+  },
+  {
+    "episode": 21,
+    "score": 1460,
+    "steps": 149,
+    "mean_predicted_q": 306.8448986079069,
+    "mean_actual_return": 514.0421665433161,
+    "mean_overestimation": -207.19726793540914
+  },
+  {
+    "episode": 22,
+    "score": 1408,
+    "steps": 142,
+    "mean_predicted_q": 289.0131719884738,
+    "mean_actual_return": 486.0424728542011,
+    "mean_overestimation": -197.0293008657273
+  },
+  {
+    "episode": 23,
+    "score": 1036,
+    "steps": 113,
+    "mean_predicted_q": 290.27133421771293,
+    "mean_actual_return": 395.3039978318617,
+    "mean_overestimation": -105.03266361414877
+  },
+  {
+    "episode": 24,
+    "score": 1452,
+    "steps": 152,
+    "mean_predicted_q": 299.12890213414244,
+    "mean_actual_return": 502.2649286243952,
+    "mean_overestimation": -203.1360264902528
+  },
+  {
+    "episode": 25,
+    "score": 4776,
+    "steps": 321,
+    "mean_predicted_q": 295.7684198302272,
+    "mean_actual_return": 1147.5733943308612,
+    "mean_overestimation": -851.8049745006341
+  },
+  {
+    "episode": 26,
+    "score": 1708,
+    "steps": 172,
+    "mean_predicted_q": 294.2459947452989,
+    "mean_actual_return": 558.4242081843614,
+    "mean_overestimation": -264.17821343906246
+  },
+  {
+    "episode": 27,
+    "score": 2396,
+    "steps": 203,
+    "mean_predicted_q": 294.5712832746835,
+    "mean_actual_return": 733.0905866211623,
+    "mean_overestimation": -438.51930334647886
+  },
+  {
+    "episode": 28,
+    "score": 788,
+    "steps": 103,
+    "mean_predicted_q": 284.94434082623826,
+    "mean_actual_return": 295.17291372906084,
+    "mean_overestimation": -10.228572902822624
+  },
+  {
+    "episode": 29,
+    "score": 2784,
+    "steps": 228,
+    "mean_predicted_q": 287.3407540572317,
+    "mean_actual_return": 806.6350478840378,
+    "mean_overestimation": -519.2942938268063
+  },
+  {
+    "episode": 30,
+    "score": 1972,
+    "steps": 160,
+    "mean_predicted_q": 292.2701305389404,
+    "mean_actual_return": 704.5590840912239,
+    "mean_overestimation": -412.28895355228343
+  },
+  {
+    "episode": 31,
+    "score": 1492,
+    "steps": 158,
+    "mean_predicted_q": 288.528760016719,
+    "mean_actual_return": 481.859471190231,
+    "mean_overestimation": -193.33071117351204
+  },
+  {
+    "episode": 32,
+    "score": 1084,
+    "steps": 116,
+    "mean_predicted_q": 300.37377995458144,
+    "mean_actual_return": 424.0844402878197,
+    "mean_overestimation": -123.71066033323825
+  },
+  {
+    "episode": 33,
+    "score": 1760,
+    "steps": 181,
+    "mean_predicted_q": 285.94038694603006,
+    "mean_actual_return": 546.446717785117,
+    "mean_overestimation": -260.50633083908696
+  },
+  {
+    "episode": 34,
+    "score": 1476,
+    "steps": 154,
+    "mean_predicted_q": 294.90201608236737,
+    "mean_actual_return": 497.9452914276114,
+    "mean_overestimation": -203.0432753452441
+  },
+  {
+    "episode": 35,
+    "score": 1772,
+    "steps": 169,
+    "mean_predicted_q": 292.0064512173805,
+    "mean_actual_return": 590.5206519289018,
+    "mean_overestimation": -298.51420071152126
+  },
+  {
+    "episode": 36,
+    "score": 2772,
+    "steps": 225,
+    "mean_predicted_q": 299.73052069769966,
+    "mean_actual_return": 826.034804384225,
+    "mean_overestimation": -526.3042836865253
+  },
+  {
+    "episode": 37,
+    "score": 1780,
+    "steps": 164,
+    "mean_predicted_q": 292.7666210081519,
+    "mean_actual_return": 598.0750322512547,
+    "mean_overestimation": -305.3084112431028
+  },
+  {
+    "episode": 38,
+    "score": 244,
+    "steps": 49,
+    "mean_predicted_q": 283.6540518001634,
+    "mean_actual_return": 99.94015545234618,
+    "mean_overestimation": 183.7138963478172
+  },
+  {
+    "episode": 39,
+    "score": 2460,
+    "steps": 212,
+    "mean_predicted_q": 284.39829757978333,
+    "mean_actual_return": 725.378036629089,
+    "mean_overestimation": -440.9797390493056
+  },
+  {
+    "episode": 40,
+    "score": 2780,
+    "steps": 229,
+    "mean_predicted_q": 295.40217703606885,
+    "mean_actual_return": 812.6164414814302,
+    "mean_overestimation": -517.2142644453613
+  },
+  {
+    "episode": 41,
+    "score": 1356,
+    "steps": 141,
+    "mean_predicted_q": 294.3362831494487,
+    "mean_actual_return": 483.073670422818,
+    "mean_overestimation": -188.73738727336928
+  },
+  {
+    "episode": 42,
+    "score": 896,
+    "steps": 107,
+    "mean_predicted_q": 293.0926161436277,
+    "mean_actual_return": 348.4614120846949,
+    "mean_overestimation": -55.36879594106722
+  },
+  {
+    "episode": 43,
+    "score": 1668,
+    "steps": 175,
+    "mean_predicted_q": 292.58675005231584,
+    "mean_actual_return": 526.6168245312634,
+    "mean_overestimation": -234.03007447894763
+  },
+  {
+    "episode": 44,
+    "score": 3048,
+    "steps": 247,
+    "mean_predicted_q": 288.7299839282325,
+    "mean_actual_return": 835.8631448338276,
+    "mean_overestimation": -547.1331609055951
+  },
+  {
+    "episode": 45,
+    "score": 2316,
+    "steps": 194,
+    "mean_predicted_q": 296.5905844304979,
+    "mean_actual_return": 759.4850392377527,
+    "mean_overestimation": -462.89445480725476
+  },
+  {
+    "episode": 46,
+    "score": 3096,
+    "steps": 249,
+    "mean_predicted_q": 288.2782572550946,
+    "mean_actual_return": 842.1463985848276,
+    "mean_overestimation": -553.868141329733
+  },
+  {
+    "episode": 47,
+    "score": 1132,
+    "steps": 122,
+    "mean_predicted_q": 285.83196608746636,
+    "mean_actual_return": 411.93744190266904,
+    "mean_overestimation": -126.10547581520264
+  },
+  {
+    "episode": 48,
+    "score": 788,
+    "steps": 100,
+    "mean_predicted_q": 292.94907440185546,
+    "mean_actual_return": 305.4695033493878,
+    "mean_overestimation": -12.520428947532368
+  },
+  {
+    "episode": 49,
+    "score": 1788,
+    "steps": 169,
+    "mean_predicted_q": 282.4954547769219,
+    "mean_actual_return": 585.4157673865485,
+    "mean_overestimation": -302.9203126096266
+  },
+  {
+    "episode": 50,
+    "score": 2332,
+    "steps": 197,
+    "mean_predicted_q": 300.0975057534155,
+    "mean_actual_return": 748.4911720478647,
+    "mean_overestimation": -448.39366629444925
+  },
+  {
+    "episode": 51,
+    "score": 1708,
+    "steps": 175,
+    "mean_predicted_q": 287.9723033796038,
+    "mean_actual_return": 543.1348309691302,
+    "mean_overestimation": -255.16252758952643
+  },
+  {
+    "episode": 52,
+    "score": 1488,
+    "steps": 157,
+    "mean_predicted_q": 301.4264739212716,
+    "mean_actual_return": 513.709647468372,
+    "mean_overestimation": -212.28317354710046
+  },
+  {
+    "episode": 53,
+    "score": 924,
+    "steps": 113,
+    "mean_predicted_q": 287.0215840297463,
+    "mean_actual_return": 340.2425455670833,
+    "mean_overestimation": -53.22096153733703
+  },
+  {
+    "episode": 54,
+    "score": 1380,
+    "steps": 139,
+    "mean_predicted_q": 288.7388687682666,
+    "mean_actual_return": 487.87594419247205,
+    "mean_overestimation": -199.1370754242054
+  },
+  {
+    "episode": 55,
+    "score": 1148,
+    "steps": 124,
+    "mean_predicted_q": 285.4843038743542,
+    "mean_actual_return": 417.10542709397146,
+    "mean_overestimation": -131.62112321961717
+  },
+  {
+    "episode": 56,
+    "score": 1896,
+    "steps": 194,
+    "mean_predicted_q": 286.72927541831103,
+    "mean_actual_return": 567.5572091781535,
+    "mean_overestimation": -280.8279337598423
+  },
+  {
+    "episode": 57,
+    "score": 1908,
+    "steps": 176,
+    "mean_predicted_q": 288.66184997558594,
+    "mean_actual_return": 638.8843680019532,
+    "mean_overestimation": -350.2225180263673
+  },
+  {
+    "episode": 58,
+    "score": 1220,
+    "steps": 134,
+    "mean_predicted_q": 288.59587359072555,
+    "mean_actual_return": 424.9002474979986,
+    "mean_overestimation": -136.30437390727295
+  },
+  {
+    "episode": 59,
+    "score": 716,
+    "steps": 96,
+    "mean_predicted_q": 291.0317268371582,
+    "mean_actual_return": 279.9824793219636,
+    "mean_overestimation": 11.049247515194663
+  },
+  {
+    "episode": 60,
+    "score": 2920,
+    "steps": 246,
+    "mean_predicted_q": 294.5627958716416,
+    "mean_actual_return": 807.9388246257755,
+    "mean_overestimation": -513.3760287541339
+  },
+  {
+    "episode": 61,
+    "score": 1468,
+    "steps": 152,
+    "mean_predicted_q": 289.3892247049432,
+    "mean_actual_return": 509.5488902295078,
+    "mean_overestimation": -220.1596655245645
+  },
+  {
+    "episode": 62,
+    "score": 2044,
+    "steps": 188,
+    "mean_predicted_q": 298.3070527746322,
+    "mean_actual_return": 654.7817002224901,
+    "mean_overestimation": -356.4746474478579
+  },
+  {
+    "episode": 63,
+    "score": 2140,
+    "steps": 181,
+    "mean_predicted_q": 291.28349422223,
+    "mean_actual_return": 716.5470633671553,
+    "mean_overestimation": -425.2635691449252
+  },
+  {
+    "episode": 64,
+    "score": 2280,
+    "steps": 186,
+    "mean_predicted_q": 288.68379580590033,
+    "mean_actual_return": 744.238004816879,
+    "mean_overestimation": -455.5542090109787
+  },
+  {
+    "episode": 65,
+    "score": 1500,
+    "steps": 159,
+    "mean_predicted_q": 293.3446381766841,
+    "mean_actual_return": 500.36123441919204,
+    "mean_overestimation": -207.01659624250797
+  },
+  {
+    "episode": 66,
+    "score": 1388,
+    "steps": 141,
+    "mean_predicted_q": 295.09534340716425,
+    "mean_actual_return": 505.9100698965583,
+    "mean_overestimation": -210.81472648939413
+  },
+  {
+    "episode": 67,
+    "score": 2720,
+    "steps": 235,
+    "mean_predicted_q": 295.29183576867933,
+    "mean_actual_return": 768.8136559007645,
+    "mean_overestimation": -473.52182013208517
+  },
+  {
+    "episode": 68,
+    "score": 1432,
+    "steps": 150,
+    "mean_predicted_q": 293.93711466471353,
+    "mean_actual_return": 484.0607068358543,
+    "mean_overestimation": -190.12359217114079
+  },
+  {
+    "episode": 69,
+    "score": 932,
+    "steps": 114,
+    "mean_predicted_q": 291.89298582913585,
+    "mean_actual_return": 357.6099291696885,
+    "mean_overestimation": -65.71694334055262
+  },
+  {
+    "episode": 70,
+    "score": 1136,
+    "steps": 121,
+    "mean_predicted_q": 296.0371212289353,
+    "mean_actual_return": 438.5310886535935,
+    "mean_overestimation": -142.4939674246582
+  },
+  {
+    "episode": 71,
+    "score": 2404,
+    "steps": 204,
+    "mean_predicted_q": 290.40447586657956,
+    "mean_actual_return": 726.8159844628718,
+    "mean_overestimation": -436.41150859629215
+  },
+  {
+    "episode": 72,
+    "score": 1072,
+    "steps": 118,
+    "mean_predicted_q": 286.11805181988217,
+    "mean_actual_return": 404.3756113833833,
+    "mean_overestimation": -118.25755956350108
+  },
+  {
+    "episode": 73,
+    "score": 1764,
+    "steps": 166,
+    "mean_predicted_q": 300.85594462199384,
+    "mean_actual_return": 602.858393736825,
+    "mean_overestimation": -302.00244911483105
+  },
+  {
+    "episode": 74,
+    "score": 2040,
+    "steps": 191,
+    "mean_predicted_q": 286.8017356832614,
+    "mean_actual_return": 632.3649512503637,
+    "mean_overestimation": -345.56321556710225
+  },
+  {
+    "episode": 75,
+    "score": 636,
+    "steps": 85,
+    "mean_predicted_q": 301.7111570470473,
+    "mean_actual_return": 261.75168322687983,
+    "mean_overestimation": 39.95947382016747
+  },
+  {
+    "episode": 76,
+    "score": 1272,
+    "steps": 129,
+    "mean_predicted_q": 288.3770692810532,
+    "mean_actual_return": 470.4160381168336,
+    "mean_overestimation": -182.03896883578045
+  },
+  {
+    "episode": 77,
+    "score": 1400,
+    "steps": 147,
+    "mean_predicted_q": 288.0561052179661,
+    "mean_actual_return": 474.18509167930677,
+    "mean_overestimation": -186.12898646134073
+  },
+  {
+    "episode": 78,
+    "score": 1900,
+    "steps": 180,
+    "mean_predicted_q": 292.60250667995876,
+    "mean_actual_return": 608.9934733428612,
+    "mean_overestimation": -316.3909666629025
+  },
+  {
+    "episode": 79,
+    "score": 1676,
+    "steps": 172,
+    "mean_predicted_q": 294.4919769819393,
+    "mean_actual_return": 553.4145254072355,
+    "mean_overestimation": -258.9225484252962
+  },
+  {
+    "episode": 80,
+    "score": 2544,
+    "steps": 217,
+    "mean_predicted_q": 288.89454650878906,
+    "mean_actual_return": 748.7829314909766,
+    "mean_overestimation": -459.8883849821875
+  },
+  {
+    "episode": 81,
+    "score": 1360,
+    "steps": 142,
+    "mean_predicted_q": 280.32937310447153,
+    "mean_actual_return": 449.85155869333545,
+    "mean_overestimation": -169.52218558886392
+  },
+  {
+    "episode": 82,
+    "score": 2452,
+    "steps": 206,
+    "mean_predicted_q": 285.86515919213156,
+    "mean_actual_return": 742.8149920510392,
+    "mean_overestimation": -456.94983285890777
+  },
+  {
+    "episode": 83,
+    "score": 1924,
+    "steps": 192,
+    "mean_predicted_q": 292.91379531224567,
+    "mean_actual_return": 596.5408144135519,
+    "mean_overestimation": -303.6270191013063
+  },
+  {
+    "episode": 84,
+    "score": 668,
+    "steps": 89,
+    "mean_predicted_q": 301.1666712385885,
+    "mean_actual_return": 275.02900239566173,
+    "mean_overestimation": 26.137668842926743
+  },
+  {
+    "episode": 85,
+    "score": 1636,
+    "steps": 169,
+    "mean_predicted_q": 299.8603428947855,
+    "mean_actual_return": 536.7170625370638,
+    "mean_overestimation": -236.85671964227828
+  },
+  {
+    "episode": 86,
+    "score": 1152,
+    "steps": 125,
+    "mean_predicted_q": 289.7973515625,
+    "mean_actual_return": 434.5182364923211,
+    "mean_overestimation": -144.72088492982107
+  },
+  {
+    "episode": 87,
+    "score": 2316,
+    "steps": 189,
+    "mean_predicted_q": 298.19928067323394,
+    "mean_actual_return": 758.1971005501143,
+    "mean_overestimation": -459.9978198768803
+  },
+  {
+    "episode": 88,
+    "score": 1096,
+    "steps": 122,
+    "mean_predicted_q": 294.64889601410414,
+    "mean_actual_return": 419.64310005509094,
+    "mean_overestimation": -124.99420404098684
+  },
+  {
+    "episode": 89,
+    "score": 660,
+    "steps": 90,
+    "mean_predicted_q": 299.857903374566,
+    "mean_actual_return": 267.4200372653208,
+    "mean_overestimation": 32.43786610924517
+  },
+  {
+    "episode": 90,
+    "score": 2624,
+    "steps": 231,
+    "mean_predicted_q": 292.18102835783196,
+    "mean_actual_return": 732.2723096591429,
+    "mean_overestimation": -440.09128130131097
+  },
+  {
+    "episode": 91,
+    "score": 2812,
+    "steps": 232,
+    "mean_predicted_q": 286.1278713489401,
+    "mean_actual_return": 794.6732114792022,
+    "mean_overestimation": -508.54534013026216
+  },
+  {
+    "episode": 92,
+    "score": 1460,
+    "steps": 153,
+    "mean_predicted_q": 294.2104122186798,
+    "mean_actual_return": 502.4583346986918,
+    "mean_overestimation": -208.24792248001194
+  },
+  {
+    "episode": 93,
+    "score": 1124,
+    "steps": 119,
+    "mean_predicted_q": 294.9876580759257,
+    "mean_actual_return": 440.64803247774404,
+    "mean_overestimation": -145.6603744018183
+  },
+  {
+    "episode": 94,
+    "score": 2044,
+    "steps": 189,
+    "mean_predicted_q": 303.0088119103164,
+    "mean_actual_return": 665.1124551769054,
+    "mean_overestimation": -362.10364326658885
+  },
+  {
+    "episode": 95,
+    "score": 2684,
+    "steps": 217,
+    "mean_predicted_q": 286.99029463666926,
+    "mean_actual_return": 802.51185967106,
+    "mean_overestimation": -515.5215650343908
+  },
+  {
+    "episode": 96,
+    "score": 2404,
+    "steps": 202,
+    "mean_predicted_q": 292.40003506499943,
+    "mean_actual_return": 754.5719535326779,
+    "mean_overestimation": -462.17191846767844
+  },
+  {
+    "episode": 97,
+    "score": 1284,
+    "steps": 135,
+    "mean_predicted_q": 284.2561601426866,
+    "mean_actual_return": 443.55974174436693,
+    "mean_overestimation": -159.30358160168032
+  },
+  {
+    "episode": 98,
+    "score": 1552,
+    "steps": 161,
+    "mean_predicted_q": 283.16043365668065,
+    "mean_actual_return": 504.89328820709824,
+    "mean_overestimation": -221.73285455041756
+  },
+  {
+    "episode": 99,
+    "score": 1512,
+    "steps": 152,
+    "mean_predicted_q": 288.5250270241185,
+    "mean_actual_return": 516.4435043184604,
+    "mean_overestimation": -227.9184772943419
+  },
+  {
+    "episode": 100,
+    "score": 2868,
+    "steps": 235,
+    "mean_predicted_q": 292.7511332410447,
+    "mean_actual_return": 824.2928811968133,
+    "mean_overestimation": -531.5417479557684
+  }
+]

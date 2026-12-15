@@ -1,0 +1,10 @@
+{
+  "algorithm": "student",
+  "network": "cnn",
+  "encoding": "one_hot",
+  "reward": "strategic",
+  "output_dir": "outputs/student_strategic_cnn_20k",
+  "seed": 42,
+  "total_steps": 20000,
+  "checkpoint_every": 20000
+}

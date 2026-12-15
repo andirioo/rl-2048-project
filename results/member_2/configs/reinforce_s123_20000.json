@@ -1,0 +1,9 @@
+{
+  "algorithm": "reinforce",
+  "network": "mlp",
+  "encoding": "log2",
+  "output_dir": "outputs/reinforce",
+  "seed": 123,
+  "total_steps": 20000,
+  "checkpoint_every": 20000
+}

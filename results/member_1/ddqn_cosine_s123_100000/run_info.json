@@ -1,0 +1,14 @@
+{
+  "algorithm": "dqn",
+  "network": "cnn",
+  "environment_steps": 100000,
+  "completed_episodes": 625,
+  "truncated_episodes": 1,
+  "updates": 24751,
+  "seconds": 1034.9558715840103,
+  "steps_per_second": 96.6224770984187,
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "note": "Training run only. Run evaluate.py for independent game-score statistics."
+}

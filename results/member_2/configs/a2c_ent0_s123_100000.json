@@ -1,0 +1,10 @@
+{
+  "algorithm": "student",
+  "network": "mlp",
+  "encoding": "log2",
+  "reward_scale": 0.01,
+  "output_dir": "outputs/student",
+  "seed": 123,
+  "total_steps": 100000,
+  "checkpoint_every": 100000
+}

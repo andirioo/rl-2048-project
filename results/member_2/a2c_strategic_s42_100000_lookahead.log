@@ -1,0 +1,17 @@
+Lookahead Eval 10/100 | score 3972 | max tile 256
+Lookahead Eval 20/100 | score 6308 | max tile 512
+Lookahead Eval 30/100 | score 3060 | max tile 256
+Lookahead Eval 40/100 | score 3508 | max tile 256
+Lookahead Eval 50/100 | score 2108 | max tile 128
+Lookahead Eval 60/100 | score 3576 | max tile 256
+Lookahead Eval 70/100 | score 2148 | max tile 128
+Lookahead Eval 80/100 | score 1316 | max tile 128
+Lookahead Eval 90/100 | score 3548 | max tile 256
+Lookahead Eval 100/100 | score 3808 | max tile 256
+
+Model: student_cnn_lookahead; completed 100/100
+Mean score: 3734.12; sample std: 1697.2916231871923
+>=512: 22.0%
+>=1024: 1.0%
+>=2048: 0.0%
+Results: results_uihyeon\a2c_strategic_s42_100000_lookahead

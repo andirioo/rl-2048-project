@@ -1,0 +1,82 @@
+[11-30 00:10:19] === part kayzin, seeds: 42 ===
+[11-30 00:10:19] unit tests
+[11-30 00:10:24] unit tests: OK
+[11-30 00:10:51] done  baseline random  mean score 1040.72
+[11-30 00:10:56] === part kayzin, seeds: 7 ===
+[11-30 00:10:56] train dqn_standard_s7_20000
+[11-30 00:11:01] done  baseline greedy  mean score 2073.24
+[11-30 00:11:01] train dqn_standard_s42_20000
+[11-30 00:12:17] === part kayzin, seeds: 123 ===
+[11-30 00:12:17] train dqn_standard_s123_20000
+[11-30 00:15:05] done  dqn_standard_s7_20000  mean score 1574.88
+[11-30 00:15:06] train ddqn_linear_s7_20000
+[11-30 00:15:09] done  dqn_standard_s42_20000  mean score 1614.0
+[11-30 00:15:09] train ddqn_linear_s42_20000
+[11-30 00:16:25] done  dqn_standard_s123_20000  mean score 1996.48
+[11-30 00:16:25] train ddqn_linear_s123_20000
+[11-30 00:19:04] done  ddqn_linear_s7_20000  mean score 1601.32
+[11-30 00:19:04] done  ddqn_linear_s42_20000  mean score 1679.84
+[11-30 00:19:04] train ddqn_cosine_s7_20000
+[11-30 00:19:04] train ddqn_cosine_s42_20000
+[11-30 00:20:35] done  ddqn_linear_s123_20000  mean score 1670.08
+[11-30 00:20:35] train ddqn_cosine_s123_20000
+[11-30 00:23:15] done  ddqn_cosine_s7_20000  mean score 1476.64
+[11-30 00:23:15] train ddqn_softmax_s7_20000
+[11-30 00:23:17] done  ddqn_cosine_s42_20000  mean score 1811.6
+[11-30 00:23:17] train ddqn_softmax_s42_20000
+[11-30 00:23:54] done  ddqn_cosine_s123_20000  mean score 1627.76
+[11-30 00:23:54] train ddqn_softmax_s123_20000
+[11-30 00:27:36] done  ddqn_softmax_s42_20000  mean score 1479.24
+[11-30 00:27:36] train dqn_standard_s42_100000
+[11-30 00:27:36] done  ddqn_softmax_s7_20000  mean score 1520.92
+[11-30 00:27:36] train dqn_standard_s7_100000
+[11-30 00:28:35] done  ddqn_softmax_s123_20000  mean score 1737.12
+[11-30 00:28:35] train dqn_standard_s123_100000
+[11-30 00:46:24] done  dqn_standard_s42_100000  mean score 2051.88
+[11-30 00:46:24] train ddqn_linear_s42_100000
+[11-30 00:46:38] done  dqn_standard_s7_100000  mean score 2130.0
+[11-30 00:46:38] train ddqn_linear_s7_100000
+[11-30 00:47:29] done  dqn_standard_s123_100000  mean score 1681.12
+[11-30 00:47:30] train ddqn_linear_s123_100000
+[11-30 01:07:05] done  ddqn_linear_s42_100000  mean score 1614.96
+[11-30 01:07:05] train ddqn_cosine_s42_100000
+[11-30 01:07:20] done  ddqn_linear_s7_100000  mean score 1958.32
+[11-30 01:07:20] train ddqn_cosine_s7_100000
+[11-30 01:08:21] done  ddqn_linear_s123_100000  mean score 1783.56
+[11-30 01:08:21] train ddqn_cosine_s123_100000
+[11-30 01:24:52] done  ddqn_cosine_s42_100000  mean score 1570.4
+[11-30 01:24:52] train ddqn_softmax_s42_100000
+[11-30 01:25:07] done  ddqn_cosine_s7_100000  mean score 1880.88
+[11-30 01:25:07] train ddqn_softmax_s7_100000
+[11-30 01:25:52] done  ddqn_cosine_s123_100000  mean score 1833.88
+[11-30 01:25:52] train ddqn_softmax_s123_100000
+[11-30 01:37:14] done  ddqn_softmax_s42_100000  mean score 2063.24
+[11-30 01:37:14] train strategic_ddqn_softmax_s42_100000
+[11-30 01:37:24] done  ddqn_softmax_s7_100000  mean score 1773.64
+[11-30 01:37:24] train strategic_ddqn_softmax_s7_100000
+[11-30 01:38:07] done  ddqn_softmax_s123_100000  mean score 3004.68
+[11-30 01:38:07] train strategic_ddqn_softmax_s123_100000
+[11-30 01:49:14] done  strategic_ddqn_softmax_s42_100000  mean score 3492.24
+[11-30 01:49:14] q-bias dqn_standard_s42_100000
+[11-30 01:49:21] done  strategic_ddqn_softmax_s7_100000  mean score 3927.12
+[11-30 01:49:21] q-bias dqn_standard_s7_100000
+[11-30 01:49:33] q-bias ddqn_linear_s42_100000
+[11-30 01:49:41] q-bias ddqn_linear_s7_100000
+[11-30 01:49:50] lookahead strategic_ddqn_softmax_s42_100000
+[11-30 01:49:59] lookahead strategic_ddqn_softmax_s7_100000
+[11-30 01:50:09] done  strategic_ddqn_softmax_s123_100000  mean score 4254.72
+[11-30 01:50:09] q-bias dqn_standard_s123_100000
+[11-30 01:50:19] done  lookahead strategic_ddqn_softmax_s42_100000  mean score 2866.08
+[11-30 01:50:19] === finished part kayzin, seeds: 42 ===
+[11-30 01:50:19] When every terminal is finished, zip the results (model files are left out):
+[11-30 01:50:19]     zip -r results_kayzin.zip results_kayzin -x '*.pt'
+[11-30 01:50:24] q-bias ddqn_linear_s123_100000
+[11-30 01:50:34] done  lookahead strategic_ddqn_softmax_s7_100000  mean score 4173.64
+[11-30 01:50:34] === finished part kayzin, seeds: 7 ===
+[11-30 01:50:34] When every terminal is finished, zip the results (model files are left out):
+[11-30 01:50:34]     zip -r results_kayzin.zip results_kayzin -x '*.pt'
+[11-30 01:50:37] lookahead strategic_ddqn_softmax_s123_100000
+[11-30 01:51:15] done  lookahead strategic_ddqn_softmax_s123_100000  mean score 5382.24
+[11-30 01:51:15] === finished part kayzin, seeds: 123 ===
+[11-30 01:51:15] When every terminal is finished, zip the results (model files are left out):
+[11-30 01:51:15]     zip -r results_kayzin.zip results_kayzin -x '*.pt'

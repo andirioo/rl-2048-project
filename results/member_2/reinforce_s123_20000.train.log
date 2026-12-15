@@ -1,0 +1,18 @@
+Episode 10 | step 1068/20000 | score 1144 | max tile 128
+Episode 20 | step 2490/20000 | score 2376 | max tile 256
+Episode 30 | step 3649/20000 | score 1224 | max tile 128
+Episode 40 | step 4912/20000 | score 544 | max tile 64
+Episode 50 | step 5987/20000 | score 700 | max tile 64
+Episode 60 | step 7079/20000 | score 620 | max tile 64
+Episode 70 | step 8235/20000 | score 648 | max tile 64
+Episode 80 | step 9424/20000 | score 712 | max tile 64
+Episode 90 | step 10633/20000 | score 916 | max tile 64
+Episode 100 | step 11814/20000 | score 1444 | max tile 128
+Episode 110 | step 12985/20000 | score 708 | max tile 64
+Episode 120 | step 14299/20000 | score 1120 | max tile 128
+Episode 130 | step 15428/20000 | score 416 | max tile 32
+Episode 140 | step 16520/20000 | score 1520 | max tile 128
+Episode 150 | step 17612/20000 | score 1196 | max tile 128
+Episode 160 | step 18784/20000 | score 708 | max tile 64
+Episode 170 | step 20000/20000 | score 204 | max tile 32
+Finished in 17.4s. Model: results_uihyeon\reinforce_s123_20000\final.pt

@@ -1,0 +1,14 @@
+{
+  "algorithm": "student",
+  "network": "mlp",
+  "environment_steps": 100000,
+  "completed_episodes": 853,
+  "truncated_episodes": 1,
+  "updates": 5413,
+  "seconds": 106.78214189992286,
+  "steps_per_second": 936.4861785009037,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "note": "Training run only. Run evaluate.py for independent game-score statistics."
+}

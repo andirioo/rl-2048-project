@@ -1,0 +1,18 @@
+Episode 10 | step 1229/20000 | score 916 | max tile 64
+Episode 20 | step 2588/20000 | score 1244 | max tile 128
+Episode 30 | step 3689/20000 | score 1564 | max tile 128
+Episode 40 | step 4846/20000 | score 1340 | max tile 128
+Episode 50 | step 5971/20000 | score 1472 | max tile 128
+Episode 60 | step 7112/20000 | score 900 | max tile 64
+Episode 70 | step 8042/20000 | score 452 | max tile 64
+Episode 80 | step 9343/20000 | score 1416 | max tile 128
+Episode 90 | step 10800/20000 | score 1092 | max tile 128
+Episode 100 | step 12093/20000 | score 2008 | max tile 128
+Episode 110 | step 13434/20000 | score 1076 | max tile 128
+Episode 120 | step 14697/20000 | score 1124 | max tile 128
+Episode 130 | step 16010/20000 | score 1136 | max tile 128
+Episode 140 | step 17021/20000 | score 552 | max tile 64
+Episode 150 | step 18102/20000 | score 600 | max tile 64
+Episode 160 | step 19311/20000 | score 1288 | max tile 128
+Episode 167 | step 20000/20000 | score 936 | max tile 128
+Finished in 138.6s. Model: results_uihyeon\a2c_strategic_s7_20000\final.pt

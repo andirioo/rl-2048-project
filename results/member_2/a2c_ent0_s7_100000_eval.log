@@ -1,0 +1,17 @@
+Evaluation 10/100 | score 3600 | max tile 256
+Evaluation 20/100 | score 1448 | max tile 128
+Evaluation 30/100 | score 1520 | max tile 128
+Evaluation 40/100 | score 2844 | max tile 256
+Evaluation 50/100 | score 1128 | max tile 64
+Evaluation 60/100 | score 3364 | max tile 256
+Evaluation 70/100 | score 1904 | max tile 128
+Evaluation 80/100 | score 1780 | max tile 128
+Evaluation 90/100 | score 1620 | max tile 128
+Evaluation 100/100 | score 5912 | max tile 512
+
+Model: student_mlp; completed 100/100
+Mean score: 2413.8; sample std: 1203.528197098897
+>=512: 6.0%
+>=1024: 0.0%
+>=2048: 0.0%
+Results: results_uihyeon\a2c_ent0_s7_100000_eval

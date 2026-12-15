@@ -1,0 +1,17 @@
+Evaluation 10/100 | score 1208 | max tile 64
+Evaluation 20/100 | score 420 | max tile 32
+Evaluation 30/100 | score 340 | max tile 32
+Evaluation 40/100 | score 412 | max tile 32
+Evaluation 50/100 | score 1512 | max tile 128
+Evaluation 60/100 | score 1052 | max tile 128
+Evaluation 70/100 | score 248 | max tile 16
+Evaluation 80/100 | score 600 | max tile 64
+Evaluation 90/100 | score 768 | max tile 64
+Evaluation 100/100 | score 780 | max tile 64
+
+Model: student_cnn; completed 100/100
+Mean score: 791.88; sample std: 454.52871096434495
+>=512: 0.0%
+>=1024: 0.0%
+>=2048: 0.0%
+Results: results_uihyeon\a2c_strategic_s123_20000_eval

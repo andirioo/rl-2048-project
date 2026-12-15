@@ -1,0 +1,132 @@
+[12-01 00:40:16] === part uihyeon, seeds: 42 ===
+[12-01 00:40:17] train reinforce_s42_20000
+[12-01 00:40:21] === part uihyeon, seeds: 7 ===
+[12-01 00:40:22] train reinforce_s7_20000
+[12-01 00:40:23] FAILED training reinforce_s7_20000 (see results_uihyeon/reinforce_s7_20000.train.log)
+[12-01 00:40:23] train a2c_s7_20000
+[12-01 00:40:24] FAILED training a2c_s7_20000 (see results_uihyeon/a2c_s7_20000.train.log)
+[12-01 00:40:24] train a2c_n5_s7_20000
+[12-01 00:40:25] FAILED training a2c_n5_s7_20000 (see results_uihyeon/a2c_n5_s7_20000.train.log)
+[12-01 00:40:25] train a2c_ent0_s7_20000
+[12-01 00:40:25] === part uihyeon, seeds: 123 ===
+[12-01 00:40:25] train reinforce_s123_20000
+[12-01 00:40:25] FAILED training a2c_ent0_s7_20000 (see results_uihyeon/a2c_ent0_s7_20000.train.log)
+[12-01 00:40:26] train a2c_strategic_s7_20000
+[12-01 00:40:26] FAILED training reinforce_s123_20000 (see results_uihyeon/reinforce_s123_20000.train.log)
+[12-01 00:40:26] train a2c_s123_20000
+[12-01 00:40:26] FAILED training a2c_strategic_s7_20000 (see results_uihyeon/a2c_strategic_s7_20000.train.log)
+[12-01 00:40:27] train reinforce_s7_100000
+[12-01 00:40:27] FAILED training a2c_s123_20000 (see results_uihyeon/a2c_s123_20000.train.log)
+[12-01 00:40:27] train a2c_n5_s123_20000
+[12-01 00:40:27] FAILED training reinforce_s7_100000 (see results_uihyeon/reinforce_s7_100000.train.log)
+[12-01 00:40:27] train a2c_s7_100000
+[12-01 00:40:28] FAILED training a2c_n5_s123_20000 (see results_uihyeon/a2c_n5_s123_20000.train.log)
+[12-01 00:40:28] train a2c_ent0_s123_20000
+[12-01 00:40:28] FAILED training a2c_s7_100000 (see results_uihyeon/a2c_s7_100000.train.log)
+[12-01 00:40:28] train a2c_n5_s7_100000
+[12-01 00:40:28] FAILED training a2c_ent0_s123_20000 (see results_uihyeon/a2c_ent0_s123_20000.train.log)
+[12-01 00:40:29] train a2c_strategic_s123_20000
+[12-01 00:40:29] FAILED training a2c_n5_s7_100000 (see results_uihyeon/a2c_n5_s7_100000.train.log)
+[12-01 00:40:29] train a2c_ent0_s7_100000
+[12-01 00:40:29] FAILED training a2c_strategic_s123_20000 (see results_uihyeon/a2c_strategic_s123_20000.train.log)
+[12-01 00:40:30] train reinforce_s123_100000
+[12-01 00:40:30] FAILED training a2c_ent0_s7_100000 (see results_uihyeon/a2c_ent0_s7_100000.train.log)
+[12-01 00:40:30] train a2c_strategic_s7_100000
+[12-01 00:40:30] FAILED training reinforce_s123_100000 (see results_uihyeon/reinforce_s123_100000.train.log)
+[12-01 00:40:31] train a2c_s123_100000
+[12-01 00:40:31] FAILED training a2c_strategic_s7_100000 (see results_uihyeon/a2c_strategic_s7_100000.train.log)
+[12-01 00:40:31] === finished part uihyeon, seeds: 7 ===
+[12-01 00:40:31] When every terminal is finished, zip the results (model files are left out):
+[12-01 00:40:31]     zip -r results_uihyeon.zip results_uihyeon -x '*.pt'
+[12-01 00:40:31] FAILED training a2c_s123_100000 (see results_uihyeon/a2c_s123_100000.train.log)
+[12-01 00:40:31] train a2c_n5_s123_100000
+[12-01 00:40:32] FAILED training a2c_n5_s123_100000 (see results_uihyeon/a2c_n5_s123_100000.train.log)
+[12-01 00:40:32] train a2c_ent0_s123_100000
+[12-01 00:40:33] FAILED training a2c_ent0_s123_100000 (see results_uihyeon/a2c_ent0_s123_100000.train.log)
+[12-01 00:40:33] train a2c_strategic_s123_100000
+[12-01 00:40:33] FAILED training a2c_strategic_s123_100000 (see results_uihyeon/a2c_strategic_s123_100000.train.log)
+[12-01 00:40:33] === finished part uihyeon, seeds: 123 ===
+[12-01 00:40:33] When every terminal is finished, zip the results (model files are left out):
+[12-01 00:40:34]     zip -r results_uihyeon.zip results_uihyeon -x '*.pt'
+[12-01 00:41:10] done  reinforce_s42_20000  mean score 2409.0
+[12-01 00:41:11] train a2c_s42_20000
+[12-01 00:41:51] done  a2c_s42_20000  mean score 793.96
+[12-01 00:41:51] train a2c_n5_s42_20000
+[12-01 00:42:49] done  a2c_n5_s42_20000  mean score 2558.32
+[12-01 00:42:49] train a2c_ent0_s42_20000
+[12-01 00:43:36] done  a2c_ent0_s42_20000  mean score 2406.8
+[12-01 00:43:36] train a2c_strategic_s42_20000
+[12-01 00:44:41] done  a2c_strategic_s42_20000  mean score 1344.24
+[12-01 00:44:41] train reinforce_s42_100000
+[12-01 00:46:13] done  reinforce_s42_100000  mean score 870.68
+[12-01 00:46:13] train a2c_s42_100000
+[12-01 00:48:20] done  a2c_s42_100000  mean score 828.44
+[12-01 00:48:20] train a2c_n5_s42_100000
+[12-01 00:51:10] done  a2c_n5_s42_100000  mean score 2686.72
+[12-01 00:51:10] train a2c_ent0_s42_100000
+[12-01 00:53:38] done  a2c_ent0_s42_100000  mean score 2406.8
+[12-01 00:53:39] train a2c_strategic_s42_100000
+[12-01 00:57:55] done  a2c_strategic_s42_100000  mean score 2413.8
+[12-01 00:57:55] lookahead a2c_s42_100000
+[12-01 00:58:26] done  lookahead a2c_s42_100000  mean score 1833.16
+[12-01 00:58:26] lookahead a2c_strategic_s42_100000
+[12-01 00:59:35] done  lookahead a2c_strategic_s42_100000  mean score 3734.12
+[12-01 00:59:35] === finished part uihyeon, seeds: 42 ===
+[12-01 00:59:35] When every terminal is finished, zip the results (model files are left out):
+[12-01 00:59:35]     zip -r results_uihyeon.zip results_uihyeon -x '*.pt'
+[12-01 01:03:00] === part uihyeon, seeds: 123 ===
+[12-01 01:03:00] train reinforce_s123_20000
+[12-01 01:03:04] === part uihyeon, seeds: 7 ===
+[12-01 01:03:04] train reinforce_s7_20000
+[12-01 01:03:51] done  reinforce_s123_20000  mean score 2287.64
+[12-01 01:03:51] train a2c_s123_20000
+[12-01 01:04:17] done  reinforce_s7_20000  mean score 785.76
+[12-01 01:04:17] train a2c_s7_20000
+[12-01 01:04:52] done  a2c_s123_20000  mean score 2979.64
+[12-01 01:04:53] train a2c_n5_s123_20000
+[12-01 01:06:04] done  a2c_s7_20000  mean score 2207.4
+[12-01 01:06:04] train a2c_n5_s7_20000
+[12-01 01:06:08] done  a2c_n5_s123_20000  mean score 2558.32
+[12-01 01:06:09] train a2c_ent0_s123_20000
+[12-01 01:07:04] done  a2c_ent0_s123_20000  mean score 2208.56
+[12-01 01:07:04] train a2c_strategic_s123_20000
+[12-01 01:08:41] done  a2c_n5_s7_20000  mean score 914.12
+[12-01 01:08:42] train a2c_ent0_s7_20000
+[12-01 01:10:35] done  a2c_strategic_s123_20000  mean score 791.88
+[12-01 01:10:36] train reinforce_s123_100000
+[12-01 01:11:35] done  a2c_ent0_s7_20000  mean score 2406.8
+[12-01 01:11:36] train a2c_strategic_s7_20000
+[12-01 01:15:46] done  a2c_strategic_s7_20000  mean score 2070.12
+[12-01 01:15:46] train reinforce_s7_100000
+[12-01 01:16:44] done  reinforce_s123_100000  mean score 2411.0
+[12-01 01:16:44] train a2c_s123_100000
+[12-01 01:17:58] done  reinforce_s7_100000  mean score 870.68
+[12-01 01:17:58] train a2c_s7_100000
+[12-01 01:20:26] done  a2c_s7_100000  mean score 2218.52
+[12-01 01:20:26] train a2c_n5_s7_100000
+[12-01 01:22:35] done  a2c_s123_100000  mean score 827.64
+[12-01 01:22:35] train a2c_n5_s123_100000
+[12-01 01:26:16] done  a2c_n5_s123_100000  mean score 2558.32
+[12-01 01:26:16] train a2c_ent0_s123_100000
+[12-01 01:28:42] done  a2c_n5_s7_100000  mean score 2212.08
+[12-01 01:28:43] train a2c_ent0_s7_100000
+[12-01 01:29:13] done  a2c_ent0_s123_100000  mean score 821.16
+[12-01 01:29:14] train a2c_strategic_s123_100000
+[12-01 01:32:23] done  a2c_ent0_s7_100000  mean score 2413.8
+[12-01 01:32:23] train a2c_strategic_s7_100000
+[12-01 01:33:22] done  a2c_strategic_s123_100000  mean score 2591.6
+[12-01 01:33:22] lookahead a2c_s123_100000
+[12-01 01:33:50] done  lookahead a2c_s123_100000  mean score 1560.68
+[12-01 01:33:50] lookahead a2c_strategic_s123_100000
+[12-01 01:34:58] done  lookahead a2c_strategic_s123_100000  mean score 3331.04
+[12-01 01:34:58] === finished part uihyeon, seeds: 123 ===
+[12-01 01:34:58] When every terminal is finished, zip the results (model files are left out):
+[12-01 01:34:58]     zip -r results_uihyeon.zip results_uihyeon -x '*.pt'
+[12-01 01:37:27] done  a2c_strategic_s7_100000  mean score 2476.76
+[12-01 01:37:27] lookahead a2c_s7_100000
+[12-01 01:38:08] done  lookahead a2c_s7_100000  mean score 3346.72
+[12-01 01:38:08] lookahead a2c_strategic_s7_100000
+[12-01 01:39:11] done  lookahead a2c_strategic_s7_100000  mean score 3416.6
+[12-01 01:39:12] === finished part uihyeon, seeds: 7 ===
+[12-01 01:39:12] When every terminal is finished, zip the results (model files are left out):
+[12-01 01:39:12]     zip -r results_uihyeon.zip results_uihyeon -x '*.pt'

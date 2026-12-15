@@ -1,0 +1,7 @@
+﻿source_archive,source_file,episodes,evaluation_seed,mean_predicted_q,mean_actual_return,relative_overestimation,share_of_steps_overestimated,epsilon_schedule,double_dqn
+results_kayzin.zip,results_kayzin/dqn_standard_s42_100000_qbias/q_bias_summary.json,100,2026,294.87467178330803,682.9773150630999,-0.5682511479080903,0.19980679439703752,linear,False
+results_kayzin.zip,results_kayzin/ddqn_linear_s42_100000_qbias/q_bias_summary.json,100,2026,290.6854262221492,586.2085841925797,-0.5041262887295863,0.2403957342926892,linear,True
+results_kayzin.zip,results_kayzin/ddqn_linear_s7_100000_qbias/q_bias_summary.json,100,2026,285.96811209173546,658.7599418220663,-0.5658993603940529,0.20211522404675758,linear,True
+results_kayzin.zip,results_kayzin/dqn_standard_s123_100000_qbias/q_bias_summary.json,100,2026,300.0013425296508,597.6625510378635,-0.4980422614589334,0.2291036950218987,linear,False
+results_kayzin.zip,results_kayzin/ddqn_linear_s123_100000_qbias/q_bias_summary.json,100,2026,292.3104239728735,626.795767685307,-0.5336432709934433,0.22508714989782425,linear,True
+results_kayzin.zip,results_kayzin/dqn_standard_s7_100000_qbias/q_bias_summary.json,100,2026,297.4614169388504,695.139717771328,-0.5720839863782565,0.20483567092317354,linear,False

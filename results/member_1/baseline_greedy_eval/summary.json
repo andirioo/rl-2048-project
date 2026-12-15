@@ -1,0 +1,16 @@
+{
+  "model": "greedy",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 2073.24,
+  "score_std": 910.6839157157847,
+  "std_ddof": 1,
+  "reached_512": 3,
+  "rate_512": 0.03,
+  "reached_1024": 0,
+  "rate_1024": 0.0,
+  "reached_2048": 0,
+  "rate_2048": 0.0
+}

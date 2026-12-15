@@ -1,0 +1,14 @@
+{
+  "algorithm": "student",
+  "network": "cnn",
+  "environment_steps": 100000,
+  "completed_episodes": 704,
+  "truncated_episodes": 1,
+  "updates": 5338,
+  "seconds": 209.2181081000017,
+  "steps_per_second": 477.97009975925306,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "note": "Training run only. Run evaluate.py for independent game-score statistics."
+}

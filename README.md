@@ -189,4 +189,26 @@ This teaching implementation was rewritten from the supplied [2048 project by Na
 - [PyTorch distributions documentation](https://docs.pytorch.org/docs/stable/distributions.html): categorical policy distributions.
 - [Gymnasium termination and truncation explanation](https://farama.org/Gymnasium-Terminated-Truncated-Step-API): why an external time limit differs from natural termination.
 
-The current delivery covers the starter code. The supplied presentation and original archive have not been modified.
+The repository now also includes archived Member_1 and Member_2 experiment artifacts. See the submitted experiment results and source documents below.
+
+
+## 10. Submitted Experiment Artifacts
+
+This repository includes the original experiment artifacts supplied for Member_1 and Member_2.
+
+| Directory | Contents |
+|---|---|
+| `results/member_1/` | DQN, Double DQN, exploration experiments, Q-value diagnostics, evaluation outputs, and 27 locally retained `final.pt` checkpoints |
+| `results/member_2/` | REINFORCE, A2C, rollout-length experiments, training and evaluation outputs |
+
+Member_2 checkpoint files were not included in the supplied result archive. No model checkpoints have been fabricated.
+
+The `docs/` directory contains:
+- `MEMBER1_MEMBER2_RESULT_AUDIT.md`: per-seed result verification.
+- `MEMBER1_MEMBER2_PPT_CORRECTIONS.md`: presentation number discrepancies.
+- `PPT_NUMBER_SOURCES_MEMBER1_MEMBER2.csv`: links between evaluation summaries and reported numbers.
+- `Q_VALUE_SOURCES_MEMBER1.csv`: Q-value diagnostic sources.
+
+The supplemental results section in `RESULTS.md` distinguishes these uploaded experiment archives from earlier documented runs. Do not combine the two datasets without checking their configurations.
+
+`results_kayzin/` is a local backup directory and is excluded from Git tracking.

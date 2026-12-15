@@ -1,0 +1,13 @@
+{
+  "episodes": 100,
+  "evaluation_seed": 2026,
+  "steps": 16638,
+  "mean_predicted_q": 292.3104239728735,
+  "mean_actual_return": 626.795767685307,
+  "mean_overestimation": -334.48534371243363,
+  "relative_overestimation": -0.5336432709934433,
+  "share_of_steps_overestimated": 0.22508714989782425,
+  "double_dqn": true,
+  "epsilon_schedule": "linear",
+  "reward": "score"
+}

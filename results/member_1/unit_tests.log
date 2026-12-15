@@ -1,0 +1,32 @@
+test_all_row_patterns_in_four_directions (test_core.EnvironmentTests.test_all_row_patterns_in_four_directions) ... ok
+test_continue_after_2048_and_truncation (test_core.EnvironmentTests.test_continue_after_2048_and_truncation) ... ok
+test_full_board_still_mergeable_at_edge (test_core.EnvironmentTests.test_full_board_still_mergeable_at_edge) ... ok
+test_invalid_action_does_not_spawn (test_core.EnvironmentTests.test_invalid_action_does_not_spawn) ... ok
+test_merge_once_and_scores (test_core.EnvironmentTests.test_merge_once_and_scores) ... ok
+test_reset_and_reproducible_environment (test_core.EnvironmentTests.test_reset_and_reproducible_environment) ... ok
+test_terminal_after_new_tile (test_core.EnvironmentTests.test_terminal_after_new_tile) ... ok
+test_baselines_and_truncation_reporting (test_core.EvaluationTests.test_baselines_and_truncation_reporting) ... ok
+test_evaluation_never_updates_agent (test_core.EvaluationTests.test_evaluation_never_updates_agent) ... ok
+test_no_completed_games_and_single_game_std (test_core.EvaluationTests.test_no_completed_games_and_single_game_std) ... ok
+test_statistics_exact_counts_and_std (test_core.EvaluationTests.test_statistics_exact_counts_and_std) ... ok
+test_checkpoint_roundtrip_all_algorithms (test_core.LearningTests.test_checkpoint_roundtrip_all_algorithms) ... ok
+test_dqn_targets_legal_mask_terminal_and_truncation (test_core.LearningTests.test_dqn_targets_legal_mask_terminal_and_truncation) ... ok
+test_dqn_updates_and_target_sync (test_core.LearningTests.test_dqn_updates_and_target_sync) ... ok
+test_encodings_and_model_shapes (test_core.LearningTests.test_encodings_and_model_shapes) ... ok
+test_epsilon_floor_and_legal_actions (test_core.LearningTests.test_epsilon_floor_and_legal_actions) ... ok
+test_reinforce_returns_and_complete_episode_update (test_core.LearningTests.test_reinforce_returns_and_complete_episode_update) ... ok
+test_replay_copies_and_is_bounded (test_core.LearningTests.test_replay_copies_and_is_bounded) ... ok
+test_reward_modes_do_not_change_game_score (test_core.LearningTests.test_reward_modes_do_not_change_game_score) ... ok
+test_invalid_temperature_rejected (test_member1.Member1SoftmaxTests.test_invalid_temperature_rejected) ... ok
+test_softmax_explores_early_and_is_nearly_greedy_late (test_member1.Member1SoftmaxTests.test_softmax_explores_early_and_is_nearly_greedy_late) ... ok
+test_softmax_respects_mask_and_evaluation_is_greedy (test_member1.Member1SoftmaxTests.test_softmax_respects_mask_and_evaluation_is_greedy) ... ok
+test_temperature_decays_and_no_random_moves (test_member1.Member1SoftmaxTests.test_temperature_decays_and_no_random_moves) ... ok
+test_cosine_epsilon_has_correct_endpoints (test_member1.Member1Tests.test_cosine_epsilon_has_correct_endpoints) ... ok
+test_double_dqn_online_selects_target_evaluates (test_member1.Member1Tests.test_double_dqn_online_selects_target_evaluates) ... ok
+test_strategic_reward_corner_bonus (test_member3.Member3Tests.test_strategic_reward_corner_bonus) ... ok
+test_strategic_reward_empty_tiles_bonus (test_member3.Member3Tests.test_strategic_reward_empty_tiles_bonus) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.069s
+
+OK

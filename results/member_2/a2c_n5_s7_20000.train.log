@@ -1,0 +1,19 @@
+Episode 10 | step 1088/20000 | score 740 | max tile 64
+Episode 20 | step 2290/20000 | score 772 | max tile 64
+Episode 30 | step 3394/20000 | score 1392 | max tile 128
+Episode 40 | step 4550/20000 | score 552 | max tile 64
+Episode 50 | step 5835/20000 | score 1980 | max tile 256
+Episode 60 | step 7097/20000 | score 576 | max tile 64
+Episode 70 | step 8200/20000 | score 1448 | max tile 128
+Episode 80 | step 9436/20000 | score 552 | max tile 64
+Episode 90 | step 10701/20000 | score 1448 | max tile 128
+Episode 100 | step 11983/20000 | score 2268 | max tile 256
+Episode 110 | step 13088/20000 | score 560 | max tile 64
+Episode 120 | step 14450/20000 | score 772 | max tile 64
+Episode 130 | step 15627/20000 | score 696 | max tile 64
+Episode 140 | step 16718/20000 | score 284 | max tile 32
+Episode 150 | step 17841/20000 | score 916 | max tile 64
+Episode 160 | step 18851/20000 | score 1624 | max tile 128
+Episode 170 | step 19921/20000 | score 692 | max tile 64
+Episode 171 | step 20000/20000 | score 608 | max tile 64
+Finished in 93.8s. Model: results_uihyeon\a2c_n5_s7_20000\final.pt

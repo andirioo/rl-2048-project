@@ -1,0 +1,14 @@
+{
+  "algorithm": "reinforce",
+  "network": "mlp",
+  "environment_steps": 100000,
+  "completed_episodes": 857,
+  "truncated_episodes": 1,
+  "updates": 857,
+  "seconds": 291.46405889990274,
+  "steps_per_second": 343.0954759136972,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "note": "Training run only. Run evaluate.py for independent game-score statistics."
+}

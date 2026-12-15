@@ -3,3 +3,8 @@
 __pycache__/
 *.pyc
 outputs/
+
+# macOS files
+.DS_Store
+# Local backup; submitted results are stored in results/
+results_kayzin/

@@ -1,0 +1,16 @@
+{
+  "model": "dqn_cnn",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 3492.24,
+  "score_std": 1496.4236228387665,
+  "std_ddof": 1,
+  "reached_512": 16,
+  "rate_512": 0.16,
+  "reached_1024": 0,
+  "rate_1024": 0.0,
+  "reached_2048": 0,
+  "rate_2048": 0.0
+}

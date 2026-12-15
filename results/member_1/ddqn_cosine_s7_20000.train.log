@@ -1,0 +1,16 @@
+Episode 10 | step 1070/20000 | score 1220 | max tile 128
+Episode 20 | step 2344/20000 | score 444 | max tile 64
+Episode 30 | step 3598/20000 | score 596 | max tile 64
+Episode 40 | step 4750/20000 | score 1156 | max tile 128
+Episode 50 | step 5991/20000 | score 896 | max tile 64
+Episode 60 | step 7374/20000 | score 2180 | max tile 256
+Episode 70 | step 8784/20000 | score 948 | max tile 64
+Episode 80 | step 10048/20000 | score 1312 | max tile 128
+Episode 90 | step 11696/20000 | score 1316 | max tile 128
+Episode 100 | step 13112/20000 | score 1644 | max tile 128
+Episode 110 | step 14690/20000 | score 2156 | max tile 128
+Episode 120 | step 16310/20000 | score 1512 | max tile 128
+Episode 130 | step 17687/20000 | score 2896 | max tile 256
+Episode 140 | step 19446/20000 | score 2508 | max tile 256
+Episode 145 | step 20000/20000 | score 468 | max tile 64
+Finished in 228.6s. Model: results_kayzin/ddqn_cosine_s7_20000/final.pt

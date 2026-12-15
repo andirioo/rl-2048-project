@@ -1,0 +1,16 @@
+Episode 10 | step 1194/20000 | score 276 | max tile 32
+Episode 20 | step 2387/20000 | score 672 | max tile 64
+Episode 30 | step 3448/20000 | score 564 | max tile 64
+Episode 40 | step 4510/20000 | score 1384 | max tile 128
+Episode 50 | step 5778/20000 | score 1808 | max tile 128
+Episode 60 | step 6963/20000 | score 744 | max tile 64
+Episode 70 | step 8205/20000 | score 1468 | max tile 128
+Episode 80 | step 9708/20000 | score 1452 | max tile 128
+Episode 90 | step 10769/20000 | score 1608 | max tile 128
+Episode 100 | step 12237/20000 | score 1432 | max tile 128
+Episode 110 | step 14004/20000 | score 856 | max tile 64
+Episode 120 | step 15513/20000 | score 1368 | max tile 128
+Episode 130 | step 17201/20000 | score 3096 | max tile 256
+Episode 140 | step 18970/20000 | score 1444 | max tile 128
+Episode 147 | step 20000/20000 | score 64 | max tile 16
+Finished in 220.2s. Model: results_kayzin/dqn_standard_s123_20000/final.pt

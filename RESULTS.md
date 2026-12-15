@@ -209,3 +209,69 @@ python evaluate_lookahead.py --checkpoint outputs/combo_100k_seed7/final.pt --ep
 # Member 2 + 3 combo evaluation (1-step lookahead)
 python evaluate_lookahead.py --checkpoint outputs/student_strategic_100k/final.pt --episodes 100 --output outputs/student_strategic_100k_lookahead
 ```
+
+
+---
+
+## Supplemental Results: Member_1 and Member_2 Uploaded Experiment Archives
+
+These tables summarize the actual evaluation files supplied in `results_kayzin.zip` and `results_uihyeon.zip`.
+
+### Evaluation protocol
+
+- Training budgets: 20,000 and 100,000 environment steps.
+- Training seeds: 42, 7, and 123.
+- Evaluation: 100 games per trained model.
+- Evaluation environment seed: 2026.
+- Learned agents use greedy action selection.
+- The supplied summaries report 100 completed games and zero truncated games.
+- Each three-seed mean below is the arithmetic mean of the three individual `summary.json` mean scores. It is not a pooled 300-game evaluation.
+
+### Member_1 — DQN experiments
+
+| Model | 20k mean | 100k mean |
+|---|---:|---:|
+| Starter DQN | 1,728.45 | 1,954.33 |
+| Double DQN — Linear | 1,650.41 | 1,785.61 |
+| Double DQN — Cosine | 1,638.67 | 1,761.72 |
+| Double DQN — Softmax | 1,579.09 | 2,280.52 |
+| Double DQN + Softmax + Strategic Reward | — | 3,891.36* |
+
+### Member_2 — Actor-Critic experiments
+
+| Model | 20k mean | 100k mean |
+|---|---:|---:|
+| REINFORCE | 1,827.47 | 1,384.12 |
+| A2C (N=20) | 1,993.67 | 1,291.53 |
+| A2C (N=5) | 2,010.25 | 2,485.71 |
+| A2C (entropy=0) | 2,340.72 | 1,880.59 |
+| Strategic A2C | 1,402.08* | 2,494.05* |
+
+*Strategic reward experiments include Member_3's contribution. These are collaborative configurations and must not be attributed to Member_1 or Member_2 alone.*
+
+### Member_1 — Baselines and Q-value diagnostics
+
+| Measurement | Mean |
+|---|---:|
+| Random baseline | 1,040.72 |
+| Greedy immediate-merge baseline | 2,073.24 |
+| Starter DQN predicted Q | 297.45 |
+| Starter DQN measured return | 658.59 |
+| Starter DQN relative difference | -54.61% |
+| Double DQN predicted Q | 289.65 |
+| Double DQN measured return | 623.92 |
+| Double DQN relative difference | -53.46% |
+
+Q-value figures are unweighted averages of the three per-seed `q_bias_summary.json` records.
+
+### Source and interpretation
+
+- Member_1 source: `results/member_1/`
+- Member_2 source: `results/member_2/`
+- Detailed per-seed values: `docs/MEMBER1_MEMBER2_RESULT_AUDIT.md`
+- Evaluation source mapping: `docs/PPT_NUMBER_SOURCES_MEMBER1_MEMBER2.csv`
+- Q-value source mapping: `docs/Q_VALUE_SOURCES_MEMBER1.csv`
+
+These are supplemental archived runs. Earlier result tables in this document are preserved as a separate result set and must not be silently replaced or mixed with these results.
+
+The presentation must identify which result set it uses and use that same set consistently across its tables, figures, and speaker notes.

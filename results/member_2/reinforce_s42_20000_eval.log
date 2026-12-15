@@ -1,0 +1,17 @@
+Evaluation 10/100 | score 516 | max tile 32
+Evaluation 20/100 | score 1876 | max tile 128
+Evaluation 30/100 | score 1496 | max tile 128
+Evaluation 40/100 | score 1332 | max tile 128
+Evaluation 50/100 | score 3224 | max tile 256
+Evaluation 60/100 | score 4764 | max tile 512
+Evaluation 70/100 | score 1920 | max tile 128
+Evaluation 80/100 | score 4664 | max tile 512
+Evaluation 90/100 | score 2620 | max tile 256
+Evaluation 100/100 | score 2528 | max tile 256
+
+Model: reinforce_mlp; completed 100/100
+Mean score: 2409.0; sample std: 1233.0857572969062
+>=512: 6.0%
+>=1024: 0.0%
+>=2048: 0.0%
+Results: results_uihyeon\reinforce_s42_20000_eval

@@ -1,0 +1,12 @@
+{
+  "algorithm": "dqn",
+  "double_dqn": true,
+  "epsilon_schedule": "softmax",
+  "network": "cnn",
+  "encoding": "one_hot",
+  "reward": "strategic",
+  "output_dir": "outputs/strategic_ddqn_softmax_20k",
+  "seed": 7,
+  "total_steps": 100000,
+  "checkpoint_every": 100000
+}
